@@ -1,0 +1,15 @@
+CREATE DATABASE `sistema_login`
+DEFAULT CHARACTER SET utf8
+DEFAULT COLLATE utf8_general_ci;
+
+USE `sistema_login`;
+
+CREATE TABLE `usuarios` (
+	id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL,
+    senha VARCHAR(100) NOT NULL,
+	dataInclusao DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+) DEFAULT CHARSET = utf8;
+
+select * from `usuarios`;

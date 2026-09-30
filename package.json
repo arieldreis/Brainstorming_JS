@@ -1,6 +1,8 @@
 {
+  "type": "module",
   "dependencies": {
     "express": "^5.2.1",
+    "mysql2": "^3.24.5",
     "pipeline": "^0.1.3",
     "ws": "^8.18.3"
   }

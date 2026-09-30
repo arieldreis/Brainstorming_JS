@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="../styles/styles.css" />
+    <script src="../services/cadastro.js" defer></script>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Cadastro de usuário</h1>
+      <form action="../services/cadastro.js" method="post">
+        <input id="nome" type="text" placeholder="Nome" />
+        <input id="email" type="email" placeholder="E-mail" />
+        <input id="senha" type="password" placeholder="Senha" />
+        <button id="cadastrar">Cadastrar</button>
+        <p id="mensagem"></p>
+        <a href="login.html">Ir para o login</a>
+      </form>
+    </main>
+  </body>
+</html>

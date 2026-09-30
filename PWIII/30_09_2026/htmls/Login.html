@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="../styles/styles.css" />
+    <script src="../services/Login.js" defer></script>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Login</h1>
+      <form action="../services/Login.js" method="post">
+          <input id="email" type="email" placeholder="E-mail" />
+          <input id="senha" type="password" placeholder="Senha" />
+          <button id="entrar">Entrar</button>
+          <p id="mensagem"></p>
+          <a href="cadastro.html">Criar cadastro</a>
+      </form>
+    </main>
+  </body>
+</html>
